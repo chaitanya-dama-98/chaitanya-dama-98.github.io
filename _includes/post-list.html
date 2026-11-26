@@ -1,0 +1,14 @@
+<ol class="post-list">
+  {%- for post in include.posts -%}
+  <li class="post-item">
+    {% include post-meta.html post=post %}
+    <h3 class="post-item-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    {%- if post.description -%}
+      <p class="post-item-excerpt">{{ post.description | escape }}</p>
+    {%- else -%}
+      <p class="post-item-excerpt">{{ post.excerpt | strip_html | truncatewords: 32 }}</p>
+    {%- endif -%}
+    {% include tag-list.html tags=post.tags %}
+  </li>
+  {%- endfor -%}
+</ol>

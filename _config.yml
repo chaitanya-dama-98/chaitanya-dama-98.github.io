@@ -1,0 +1,55 @@
+# Site settings — edit these to make the blog yours.
+title: chaitanya-dama-98
+tagline: notes, experiments & things I've learned
+description: >-
+  Notes, experiments and things I've learned: code, tools,
+  security, and whatever I'm building next.
+author:
+  name: Chaitanya Dama
+  github: chaitanya-dama-98
+
+url: "https://chaitanya-dama-98.github.io"
+baseurl: ""
+
+# Links shown in the header / footer
+nav:
+  - title: posts
+    url: /
+  - title: tags
+    url: /tags/
+  - title: about
+    url: /about/
+
+social:
+  github: https://github.com/chaitanya-dama-98
+
+# Build settings (all supported natively by GitHub Pages)
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+timezone: Asia/Kolkata
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - WRITING.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

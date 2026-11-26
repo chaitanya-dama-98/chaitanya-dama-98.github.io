@@ -1,0 +1,18 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <p class="hero-cmd"><span class="accent">$</span> whoami</p>
+  <h1>Hi, I'm {{ site.author.name }}.</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+<section>
+  <h2 class="section-label">ls -lt posts/</h2>
+  {% if site.posts.size > 0 %}
+    {% include post-list.html posts=site.posts %}
+  {% else %}
+    <p class="empty">// nothing here yet. Add a file to _posts/ to publish your first post.</p>
+  {% endif %}
+</section>
